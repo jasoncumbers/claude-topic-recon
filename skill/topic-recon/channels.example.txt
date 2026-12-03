@@ -1,0 +1,9 @@
+# topic-recon watch list (example). Your real list lives at ~/.config/topic-recon/channels.txt
+# and starts empty. Put the channels YOU want checked on every topic: competitors, peers,
+# the channels your audience already watches. One per line: a handle or a channel URL.
+# Lines starting with # are ignored.
+#
+# A few well-known public channels, just to show the format:
+@veritasium
+@3blue1brown
+https://www.youtube.com/@kurzgesagt
